@@ -6,14 +6,8 @@ planning/implementation. This is a living document and might change during the c
 # **BUGS**
 
 # Additional Features
- 1. Add ability to add/remove technologies to a focus.
-  - Technologies will still need to be created on the admin page. They will be able to be added or removed from the focus/[id] page.
-2. Styling for the admin page will be styled using shadcn/ui
-  - Cards will need to be used.
-  - Ensure the responsive design is used. Currently, on mobile, the cards don't stack and the submit buttons overflow and are hidden.
 3. Adjust the headings styles for prose for rendered markdown on the site. Specifically h3-h6 
 4. Add a publish mode.
-5. Create a mobile nav bar that hamburgers
 
 # Testing implementation
 ## Testing stack
