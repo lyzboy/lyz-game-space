@@ -17,6 +17,12 @@ const Sites = () => {
     //   link: "https://lyzboy.github.io",
     // },
     {
+      title: "Lyz Ledger",
+      image: "/images/lyz_ledger.png",
+      description: "An online check register built from the ground up!",
+      link: "https://budget.lyzgame.space",
+    },
+    {
       title: "Rivers Karate",
       image: "/images/rivers_karate.png",
       description: "The website for the karate dojo, River's Karate For Christ",
